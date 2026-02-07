@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="padding_small">4dp</dimen>
+    <dimen name="padding_medium">8dp</dimen>
+    <dimen name="padding_large">16dp</dimen>
+    <dimen name="padding_xlarge">24dp</dimen>
+    <dimen name="padding_xxlarge">32dp</dimen>
+    <dimen name="padding_xxxlarge">64dp</dimen>
+
+
+    <dimen name="width_btn">140dp</dimen>
+    <dimen name="width_btn_tablet">260dp</dimen>
+    <dimen name="pic_width_tablet">600dp</dimen>
+
+    <dimen name="pic_hight">480dp</dimen>
+    <dimen name="pic_hight_tablet">720dp</dimen>
+
+
+    <dimen name="font_size_text_tablet">25sp</dimen>
+
+
+</resources>

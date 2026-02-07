@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="author">Генри Джастис Форд</string>
+
+    <string name="pic1">Антонио не боится Огра</string>
+    <string name="pic2">Вергилий и Дух Эви</string>
+    <string name="pic3">Сэр Мордред</string>
+    <string name="pic4">Ганс сражается с безголовыми гномами</string>
+    <string name="pic5">Дракон улетает с Императрицей</string>
+
+    <string name="previous_btn">предыдущий</string>
+    <string name="next_btn">следующий</string>
+</resources>
